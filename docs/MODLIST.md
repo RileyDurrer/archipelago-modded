@@ -121,6 +121,7 @@ If 1–3 crash and 4 works, drop Big Cannons to the Watchlist and use TNT cannon
 | TownTopia: Additions | CurseForge (fan add-on by AnthonyS1337) | 2026-11-20 | Depends on TownTopia | Add after TownTopia works |
 | TownTopia: Integrations | CurseForge (fan add-on by AnthonyS1337) | 2026-11-20 | Depends on TownTopia | Add after TownTopia works |
 | Sky Archipelago | Modrinth `sky-archipelago` | 2026-11-22: v1.4 (2026-10-31), NeoForge 1.21.1 only, All Rights Reserved | Fallback world type if no Tectonic seed gives a good archipelago. Configurable island sizes, spacing and ocean layer; built for Aeronautics. Replaces terrain, so Tectonic would come out; unknown whether Terralith biomes survive | Only if seed hunting with default Tectonic fails |
+| Portolan Project | Unknown (no Modrinth, CurseForge or GitHub page found 2026-12-18) | 2026-12-18: not released yet, per Riley | Requested by Riley 2026-12-18. Nothing is known about its loader, version, licence or download policy | A public release on NeoForge 1.21.1, then the usual checks (Sodium, Sable, packwiz download, server side) |
 | Aero Ship Buoyancy | Modrinth `aero-ship-buoyancy` | 2026-11-19: v1.4.0 | May overlap Waterworks' buoyancy | Only if Waterworks' buoyancy isn't enough |
 
 ## Dropped
