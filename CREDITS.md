@@ -48,3 +48,5 @@ installed, this file will list each mod's authors and links.
   issue trackers, and the Modrinth API for each add-on.
 - Create: Winery by robinfrt (All Rights Reserved), https://modrinth.com/mod/create-winery; version, size, sides and
   dependencies checked 2026-12-18 from the Modrinth API. Fed the batch 4 entry in the mod list.
+- Book of Dragons (by the Book of Dragons team, MrMagister among them) and FAUNA Engine, both All Rights Reserved, https://modrinth.com/mod/book-of-dragons and https://modrinth.com/mod/fauna-engine; versions, sizes, sides and dependencies checked 2026-12-18 from the Modrinth API. Fed the batch 4 entries in the mod list.
+- Book of Dragons: Playable Dragons (https://modrinth.com/mod/playabledragons) and Dragonlift (https://modrinth.com/mod/dragonlift), both All Rights Reserved; versions, sizes and sides checked 2026-12-18 from the Modrinth API. Author names unverified. Fed the batch 4 entries in the mod list.
