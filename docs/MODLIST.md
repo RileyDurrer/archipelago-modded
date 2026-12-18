@@ -82,6 +82,7 @@ against (reason given).
 | Polymorph | Modrinth `polymorph` | 1.2.0+1.21.1 | LGPL-3.0 | |
 | GraveStone Mod | Modrinth `gravestone-mod` | neoforge-1.21.1-1.0.40 | All Rights Reserved | |
 | Chunky | Modrinth `chunky` | 1.4.23 | GPL-3.0 | Pre-generate the world on the server |
+| Create: Winery | Modrinth `create-winery` | 2.0.3 (2026-10-24), `create_winery-2.0.3-neoforge-1.21.1.jar`, 0.5 MB | All Rights Reserved | Requested by Riley 2026-12-18. Create add-on: grapes, wine and a winery build. Client and server. Requires Create (already in the pack); JEI optional. Not tested with Sable or Aeronautics; Riley loads the final pack and reports problems |
 | Conquest Reforged (ConquestStudios) | Modrinth `conquest-reforged` and CurseForge (project 250077) | 1.7.0 (2026-12-04) | All Rights Reserved | Requested by Riley 2026-12-17; **Riley will not test it beforehand**: he loads the final pack and reports back if it fails. Building blocks (12,000+, 32x textures); 232 MB; client and server. Needs Polytone, Entity Model Features and Entity Texture Features (CurseForge; Modrinth lists none, so check the jar), also on the server. Download policy unstated: confirm packwiz can fetch it. Untested with Sodium and Sable; no open issues for them (Sable not searched). If the pack fails to load, suspect this first |
 
 ### Cannon tests (batch 2)
