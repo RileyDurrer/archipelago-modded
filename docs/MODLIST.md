@@ -112,6 +112,7 @@ If 1–3 crash and 4 works, drop Big Cannons to the Watchlist and use TNT cannon
 | Mod | Source | Question |
 |---|---|---|
 | Create Aeronautics: Transmission & Linkage | Modrinth `create-aeronautics-transmission-linkage` | Extra vehicle parts: in or out? |
+| Conquest Reforged (ConquestStudios) | Modrinth `conquest-reforged` and CurseForge (project 250077) | Requested by Riley 2026-12-17. Building-block mod (12,000+ blocks, 32x textures). NeoForge 1.21.1 build **1.7.0** (2026-12-04), client and server, **All Rights Reserved**, **232 MB**. Needs Polytone, Entity Model Features and Entity Texture Features per CurseForge (Modrinth lists no dependencies, so confirm against the jar); a server needs them too, inferred from metadata. Its pages don't state a third-party download policy, so confirm packwiz can fetch it. Open issues (2026-12-17): none for NeoForge, Sodium or Create; crash reports are old or GPU-specific. Not searched: Sable, dedicated server. Rebuilds the creative inventory. Test alone first: Sodium, Sable, and the 232 MB server download. In or out? |
 
 ## Watchlist (wanted, not ready yet)
 | Mod | Source | Checked | Why it's waiting | What would make it ready |
