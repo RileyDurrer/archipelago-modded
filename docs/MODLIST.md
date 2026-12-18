@@ -79,6 +79,7 @@ against (reason given).
 | Polymorph | Modrinth `polymorph` | 1.2.0+1.21.1 | LGPL-3.0 | |
 | GraveStone Mod | Modrinth `gravestone-mod` | neoforge-1.21.1-1.0.40 | All Rights Reserved | |
 | Chunky | Modrinth `chunky` | 1.4.23 | GPL-3.0 | Pre-generate the world on the server |
+| Conquest Reforged (ConquestStudios) | Modrinth `conquest-reforged` and CurseForge (project 250077) | 1.7.0 (2026-12-04) | All Rights Reserved | Requested by Riley 2026-12-17; **Riley will not test it beforehand**: he loads the final pack and reports back if it fails. Building blocks (12,000+, 32x textures); 232 MB; client and server. Needs Polytone, Entity Model Features and Entity Texture Features (CurseForge; Modrinth lists none, so check the jar), also on the server. Download policy unstated: confirm packwiz can fetch it. Untested with Sodium and Sable; no open issues for them (Sable not searched). If the pack fails to load, suspect this first |
 
 ### Cannon tests (batch 2)
 Decided 2026-11-21: Big Cannons is in unless plain TNT cannons already work
@@ -112,7 +113,6 @@ If 1–3 crash and 4 works, drop Big Cannons to the Watchlist and use TNT cannon
 | Mod | Source | Question |
 |---|---|---|
 | Create Aeronautics: Transmission & Linkage | Modrinth `create-aeronautics-transmission-linkage` | Extra vehicle parts: in or out? |
-| Conquest Reforged (ConquestStudios) | Modrinth `conquest-reforged` and CurseForge (project 250077) | Requested by Riley 2026-12-17. Building-block mod (12,000+ blocks, 32x textures). NeoForge 1.21.1 build **1.7.0** (2026-12-04), client and server, **All Rights Reserved**, **232 MB**. Needs Polytone, Entity Model Features and Entity Texture Features per CurseForge (Modrinth lists no dependencies, so confirm against the jar); a server needs them too, inferred from metadata. Its pages don't state a third-party download policy, so confirm packwiz can fetch it. Open issues (2026-12-17): none for NeoForge, Sodium or Create; crash reports are old or GPU-specific. Not searched: Sable, dedicated server. Rebuilds the creative inventory. Test alone first: Sodium, Sable, and the 232 MB server download. In or out? |
 
 ## Watchlist (wanted, not ready yet)
 | Mod | Source | Checked | Why it's waiting | What would make it ready |
