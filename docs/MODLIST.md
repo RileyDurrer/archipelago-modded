@@ -82,6 +82,7 @@ against (reason given).
 | Polymorph | Modrinth `polymorph` | 1.2.0+1.21.1 | LGPL-3.0 | |
 | GraveStone Mod | Modrinth `gravestone-mod` | neoforge-1.21.1-1.0.40 | All Rights Reserved | |
 | Chunky | Modrinth `chunky` | 1.4.23 | GPL-3.0 | Pre-generate the world on the server |
+| Conquest Reforged (ConquestStudios) | Modrinth `conquest-reforged` and CurseForge (project 250077) | 1.7.0 (2026-12-04) | All Rights Reserved | Requested by Riley 2026-12-17; **Riley will not test it beforehand**: he loads the final pack and reports back if it fails. Building blocks (12,000+, 32x textures); 232 MB; client and server. Needs Polytone, Entity Model Features and Entity Texture Features (CurseForge; Modrinth lists none, so check the jar), also on the server. Download policy unstated: confirm packwiz can fetch it. Untested with Sodium and Sable; no open issues for them (Sable not searched). If the pack fails to load, suspect this first |
 
 ### Cannon tests (batch 2)
 Decided 2026-11-21: Big Cannons is in unless plain TNT cannons already work
@@ -123,6 +124,7 @@ If 1–3 crash and 4 works, drop Big Cannons to the Watchlist and use TNT cannon
 | TownTopia: Additions | CurseForge (fan add-on by AnthonyS1337) | 2026-11-20 | Depends on TownTopia | Add after TownTopia works |
 | TownTopia: Integrations | CurseForge (fan add-on by AnthonyS1337) | 2026-11-20 | Depends on TownTopia | Add after TownTopia works |
 | Sky Archipelago | Modrinth `sky-archipelago` | 2026-11-22: v1.4 (2026-10-31), NeoForge 1.21.1 only, All Rights Reserved | Fallback world type if no Tectonic seed gives a good archipelago. Configurable island sizes, spacing and ocean layer; built for Aeronautics. Replaces terrain, so Tectonic would come out; unknown whether Terralith biomes survive | Only if seed hunting with default Tectonic fails |
+| Portolan Project | Unknown (no Modrinth, CurseForge or GitHub page found 2026-12-18) | 2026-12-18: not released yet, per Riley | Requested by Riley 2026-12-18. Nothing is known about its loader, version, licence or download policy | A public release on NeoForge 1.21.1, then the usual checks (Sodium, Sable, packwiz download, server side) |
 | Aero Ship Buoyancy | Modrinth `aero-ship-buoyancy` | 2026-11-19: v1.4.0 | May overlap Waterworks' buoyancy | Only if Waterworks' buoyancy isn't enough |
 
 ## Dropped

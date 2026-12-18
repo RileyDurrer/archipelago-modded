@@ -19,6 +19,10 @@ installed, this file will list each mod's authors and links.
 - Compatibility notes: the bug trackers for Create Aeronautics
   (https://github.com/Creators-of-Aeronautics/Simulated-Project) and Sable
   (https://github.com/ryanhcode/sable); specific issues are linked in the mod list.
+- Conquest Reforged by ConquestStudios (All Rights Reserved), https://modrinth.com/mod/conquest-reforged and
+  https://www.curseforge.com/minecraft/mc-mods/conquest-reforged; version, size, dependencies and issues
+  checked 2026-12-17 from the Modrinth API, its CurseForge file page and its GitHub issue tracker
+  (https://github.com/Conquest-Reforged/ConquestReforged/issues). Fed the batch 4 entry in the mod list.
 - Player install flow ([docs/PLAYER-SITE.md](docs/PLAYER-SITE.md)), checked
   2026-11-21: packwiz docs (https://packwiz.infra.link), packwiz-installer
   source and issue #93 (https://github.com/packwiz/packwiz-installer), and the
