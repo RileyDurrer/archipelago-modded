@@ -22,4 +22,27 @@ installed, this file will list each mod's authors and links.
 - Conquest Reforged by ConquestStudios (All Rights Reserved), https://modrinth.com/mod/conquest-reforged and
   https://www.curseforge.com/minecraft/mc-mods/conquest-reforged; version, size, dependencies and issues
   checked 2026-12-17 from the Modrinth API, its CurseForge file page and its GitHub issue tracker
-  (https://github.com/Conquest-Reforged/ConquestReforged/issues). Fed the Undecided entry in the mod list.
+  (https://github.com/Conquest-Reforged/ConquestReforged/issues). Fed the batch 4 entry in the mod list.
+- Player install flow ([docs/PLAYER-SITE.md](docs/PLAYER-SITE.md)), checked
+  2026-11-21: packwiz docs (https://packwiz.infra.link), packwiz-installer
+  source and issue #93 (https://github.com/packwiz/packwiz-installer), and the
+  Prism Launcher wiki and 9.0 release notes (https://prismlauncher.org).
+- Artifacts loot coverage ([docs/research/2026-11-21-artifacts-loot.md](docs/research/2026-11-21-artifacts-loot.md)):
+  Artifacts source and issue #212 (https://github.com/ochotonida/artifacts),
+  YUNG's structure mod sources (https://github.com/YUNG-GANG), Stardust Labs'
+  Structory and Terralith sources (https://github.com/Stardust-Labs-MC), and
+  NeoForge's loot table patch (https://github.com/neoforged/NeoForge).
+- Aquamirae with Terralith and Tectonic (notes in the mod list), checked
+  2026-11-21: Aquamirae source and issues #18, #45
+  (https://github.com/ObscuriaLithium/Aquamirae), Terralith's overworld
+  definition (https://github.com/Stardust-Labs-MC/Terralith), and the
+  Modrinth pages and API for all three.
+- Farmer's Delight and its Create add-ons (notes in the mod list), checked
+  2026-11-21: Modrinth API, the Farmer's Delight source and issues
+  (https://github.com/vectorwing/FarmersDelight), Slice & Dice's licence and
+  issues (https://github.com/PssbleTrngle/SliceAndDice), and the Sable issue
+  tracker.
+- Create storage and logistics ([docs/research/2026-11-21-create-storage.md](docs/research/2026-11-21-create-storage.md)),
+  checked 2026-11-21: Create 6.0.10 source (lang and config files,
+  https://github.com/Creators-of-Create/Create), the Sable and Aeronautics
+  issue trackers, and the Modrinth API for each add-on.

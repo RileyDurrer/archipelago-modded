@@ -38,7 +38,6 @@ against (reason given).
 ### Batch 2: tech
 | Mod | Source | Version checked | Licence | Notes |
 |---|---|---|---|---|
-| Applied Energistics 2 | Modrinth `ae2` | 19.2.20 | Multiple | Chosen over Refined Storage |
 | Create Crafts & Additions | Modrinth `createaddition` | neoforge-1.21.1-1.7.2 | MIT | Electricity |
 | Create: Enchantment Industry | Modrinth `create-enchantment-industry` | 2.5.4b | LGPL-3.0 | |
 | Create: Copycats+ | Modrinth `copycats` | (latest 1.21.1) | | Light blocks for ship hulls |
@@ -46,21 +45,27 @@ against (reason given).
 | Ritchie's Projectile Library | Modrinth `rpl` | (latest 1.21.1) | MIT | Required by Big Cannons |
 | Create: The Factory Must Grow (TFMG) | Modrinth `create-tfmg` | 1.2.0 (2026-01-07; tagged for all 1.21.x, so confirm the jar loads on 1.21.1, else 1.1.1 `tfmg-1.1.1-1.21.1.jar`) | MIT Non-AI License | Requested by players 2026-11-22: oil, refining, diesel and engines for a shared power plant and a fuel depot. Only reported Sable issue is a model-loading warning ([Sable #1430](https://github.com/ryanhcode/sable/issues/1430)). Test: a TFMG engine running on a moving ship |
 | Create: Numismatics | Modrinth `numismatics` | 1.1.0+neoforge-mc1.21.1 (2026-08-27) | LGPL-3.0 | Requested by players 2026-11-22: currency, bank accounts and vendor blocks, so players can sell power and goods. No Sable issues found |
+| Farmer's Delight | Modrinth `farmers-delight` | 1.21.1-1.3.4 (2026-08-29) | MIT | Added by Riley 2026-11-21: crops, meals and cooking blocks (pot, stove, skillet, cutting board). No dependencies. Supports AppleSkin and JEI. Its chest loot uses vanilla tables, so most YUNG's chests won't carry it. Cooking-pot and cutting-board dupes on ship assembly are fixed ([FD #1278](https://github.com/vectorwing/FarmersDelight/issues/1278), [Sable #612](https://github.com/ryanhcode/sable/issues/612)); a general container dupe is still open ([Sable #170](https://github.com/ryanhcode/sable/issues/170)). Test: assemble a ship with a full cooking pot |
+| Create Slice & Dice | Modrinth `slice-and-dice` | 4.3.4 (2026-09-20) | All Rights Reserved; modpacks allowed when downloaded unmodified from official sources | Added by Riley 2026-11-21: automates Farmer's Delight with Create (Slicer, Mixer cooking, sprinklers). Needs Kotlin for Forge. Supports Aeronautics ships since 4.3.0 ([#297](https://github.com/PssbleTrngle/SliceAndDice/issues/297)); sprinklers on ships are "a bit experimental" per the author ([#281](https://github.com/PssbleTrngle/SliceAndDice/issues/281)) |
+| Create: Additional Logistics | Modrinth `create-additional-logistics` | 1.4.5 (2026-01-14) | MIT | Added by Riley 2026-11-21. Stops factory gauges flooding the network with ingredient packages. See [storage research](research/2026-11-21-create-storage.md) |
+| Create: Re-Packager Fix | Modrinth `create-re-packager-fix` | 1.1.0 (2026-09-12) | MIT | Added by Riley 2026-11-21. Server-side patch for Create 6.0.10's open re-packager dupe ([Create #8082](https://github.com/Creators-of-Create/Create/issues/8082)); remove once Create fixes it |
+| Create: Vibrant Vaults | Modrinth `create-vibrant-vaults` | 0.3.2 (2025-03-31) | MIT; modpacks must take downloads from Modrinth, which packwiz does | Added by Riley 2026-11-21. Vault styles, shipping containers, colour-coded frogports and packagers |
+| Storage Drawers | Modrinth `storagedrawers` | 1.21.1-13.11.4 (2025-09-14) | MIT | Added by Riley 2026-11-21 as simple storage for players who find Create logistics hard. Works with Create funnels. Bases only: on ships, drawer contents don't render ([Sable #178](https://github.com/ryanhcode/sable/issues/178)) and taking items out causes lag ([Sable #761](https://github.com/ryanhcode/sable/issues/761)) |
+| Kotlin for Forge | Modrinth `kotlin-for-forge` | (latest 1.21.1) | | Required by Slice & Dice |
 | Sophisticated Backpacks | Modrinth `sophisticated-backpacks` | 1.21.1-3.26.22.2257 | All Rights Reserved | |
-| Sophisticated Storage | Modrinth `sophisticated-storage` | 1.21.1-1.6.20.2239 | All Rights Reserved | |
 
 ### Batch 3: world and exploration
 | Mod | Source | Version checked | Licence | Notes |
 |---|---|---|---|---|
-| Terralith | Modrinth `terralith` | 2.6.2 | Stardust Labs License | Server-side world generation |
-| Tectonic | Modrinth `tectonic` | 3.0.28-neoforge-21.1 | MIT | Server-side world generation |
+| Terralith | Modrinth `terralith` | 2.6.2 | Stardust Labs License | Server-side world generation. 2.6.x needs Lithostitched ([Modrinth](https://modrinth.com/mod/terralith)). Kept by Riley 2026-11-21 after seeing its biomes |
+| Tectonic | Modrinth `tectonic` | 3.0.28-neoforge-21.1 | MIT | Server-side world generation. Needs Lithostitched; has built-in Terralith support ([Modrinth](https://modrinth.com/mod/tectonic)) |
 | YUNG's Better Dungeons, Mineshafts, Strongholds, Desert Temples, Jungle Temples, Ocean Monuments, Nether Fortresses, Witch Huts | Modrinth `yungs-better-*` | 1.21.1-NeoForge (2024–25 builds) | LGPL-3.0 | Server-side; need YUNG's API |
 | When Dungeons Arise | Modrinth `when-dungeons-arise` | 2.1.68 | All Rights Reserved | Includes sky dungeons, good airship targets |
 | Explorify | Modrinth `explorify` | v1.6.6 | All Rights Reserved | |
 | Structory | Modrinth `structory` | 1.3.17 | Stardust Labs License | |
 | Nullscape | Modrinth `nullscape` | 1.2.14 | Stardust Labs License | |
-| Aquamirae | Modrinth `aquamirae` | 7.2.13 | Obscuria Modding License | |
-| Artifacts | Modrinth `artifacts` | 13.2.5 | MIT | |
+| Aquamirae | Modrinth `aquamirae` | 7.2.13 | Obscuria Modding License | Kept by Riley 2026-11-21, checked against Terralith and Tectonic the same day. Needs Fragmentum (5.0.0+) and GeckoLib (4.8.0+). The Ice Maze is not a new biome: a biome modifier turns vanilla deep frozen and deep cold oceans into it (config `ice_maze_biomes`), and Terralith still generates both, so there is nothing for it to drop. Watch for: the Ice Maze covering huge areas with Tectonic's oceans ([Aquamirae #18](https://github.com/ObscuriaLithium/aquamirae/issues/18); fix by limiting it to `deep_frozen_ocean`), and pirate structures spawning too low ([Aquamirae #45](https://github.com/ObscuriaLithium/aquamirae/issues/45), reported on 1.20.1). Test with `/locate structure aquamirae:pirate_ship`. No Sable or Aeronautics reports found |
+| Artifacts | Modrinth `artifacts` | 13.2.5 | MIT | Kept by Riley 2026-11-21 for exploration. Loot only lands in vanilla loot tables, so most YUNG's rooms, Structory and probably When Dungeons Arise won't carry it; campsites, mineshafts and temples will. See [Artifacts loot research](research/2026-11-21-artifacts-loot.md) |
 | Naturalist | Modrinth `naturalist` | 2.0.7+1.21.1-neoforge | Custom | |
 
 ### Batch 4: vanilla+ / QoL
@@ -68,10 +73,8 @@ against (reason given).
 |---|---|---|---|---|
 | JEI | Modrinth `jei` | 19.70.0.469 | MIT | Recipe viewer |
 | Jade | Modrinth `jade` | 15.10.6+neoforge | CC-BY-NC-SA-4.0 | |
-| Xaero's Minimap | Modrinth `xaeros-minimap` | neoforge-1.21.1-26.6.0 | All Rights Reserved | Open report of the game hanging on the loading screen with Sable + Xaero's Minimap ([Sable #1109](https://github.com/ryanhcode/sable/issues/1109)). Fallback: JourneyMap |
 | Xaero's World Map | Modrinth `xaeros-world-map` | neoforge-1.21.1-1.47.0 | All Rights Reserved | |
 | AppleSkin | Modrinth `appleskin` | 3.0.9+mc1.21 | Unlicense | |
-| Mouse Tweaks | Modrinth `mouse-tweaks` | 1.21-2.26.1-neoforge | BSD-3-Clause | |
 | Controlling | Modrinth `controlling` | 19.0.5 | MIT | |
 | Carry On | Modrinth `carry-on` | 2.2.6 | LGPL-3.0 | |
 | Carry On + Create Aeronautics Compat | Modrinth `carryon-aeronautics-compat` | (latest 1.21.1) | | Lets Carry On work on moving ships; server-side |
@@ -129,9 +132,13 @@ If 1–3 crash and 4 works, drop Big Cannons to the Watchlist and use TNT cannon
 |---|---|
 | Mekanism | Open bug report of a rendering problem with Aeronautics/Sable; pulls play away from Create (Crafts & Additions covers power). Confirmed by Riley 2026-11-21 |
 | Waystones | Airships make getting there the fun part. Confirmed by Riley 2026-11-21 |
-| Refined Storage | Duplicates AE2 |
+| Applied Energistics 2 | Decided by Riley 2026-11-21: Create 6's own storage (vaults, packagers, Stock Keeper) covers search and ordering in a more physical, Create-style way, and AE2 has several open crash reports on Sable ([Sable #1222](https://github.com/ryanhcode/sable/issues/1222)). See [storage research](research/2026-11-21-create-storage.md) |
+| Refined Storage | Another digital storage mod; same reasons as AE2 |
 | Embeddium | Sodium now has a native NeoForge build |
-| Inventory Profiles Next | Mouse Tweaks covers most of it |
+| Sophisticated Storage | Cut by Riley 2026-11-21: the storage mod needs a deliberate choice (see Undecided) |
+| Xaero's Minimap | Players who want a minimap can add their own. Decided by Riley 2026-11-21. Also had an open loading-screen hang report with Sable ([Sable #1109](https://github.com/ryanhcode/sable/issues/1109)) |
+| Mouse Tweaks | Changes how inventory clicks and drags behave, which breaks players' habits. Decided by Riley 2026-11-21 |
+| Inventory Profiles Next | Same reason as Mouse Tweaks: changes inventory behaviour players are used to |
 | C2ME | Still alpha |
 | Noisium | No update since 2024 |
 | Sable Water Fix | Single release, ~1k downloads, code stated as AI-generated; too risky beside Sable |
