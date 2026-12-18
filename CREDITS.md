@@ -46,3 +46,5 @@ installed, this file will list each mod's authors and links.
   checked 2026-11-21: Create 6.0.10 source (lang and config files,
   https://github.com/Creators-of-Create/Create), the Sable and Aeronautics
   issue trackers, and the Modrinth API for each add-on.
+- Create: Winery by robinfrt (All Rights Reserved), https://modrinth.com/mod/create-winery; version, size, sides and
+  dependencies checked 2026-12-18 from the Modrinth API. Fed the batch 4 entry in the mod list.
